@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "version": "0.3.4",
+  "files": {
+    "LEEME.txt": "dbf5d86fcff024dc4999be161e64b7b295bf4d4aee8c9eea476b4b8ef960f3af",
+    "app.py": "5f67bf471e7bf805be50861fd714c1ff60621460f690ecd21372ec76b6e89e2f",
+    "engine.py": "bb26e7a727e7732359937ddccde038dc2390c59b2bbf6fbd8a8985a9eceb2f22",
+    "secrets_win.py": "d9b9f4ce944f614c98dfb4732e4b07c6676fea4776b46aae845a658e8b8c9aca",
+    "test_engine.py": "b6011f6891d30aa17f701b299297f52ca3aa8f682d124ede4714abbb50f295f1",
+    "test_update.py": "3c039c3388227d301b18e6e56d1aed507148415c025aef9c89308e18e3a8b488",
+    "updater.py": "6a05947bab0de04c4a24b0edd1ffa41bb0f29ff36a56430f389c08de8dff60dd"
+  },
+  "notes": "Prueba inicial de actualización remota: verifica el reinicio y conserva tus datos. Incluye una guía breve del nuevo canal."
+}
