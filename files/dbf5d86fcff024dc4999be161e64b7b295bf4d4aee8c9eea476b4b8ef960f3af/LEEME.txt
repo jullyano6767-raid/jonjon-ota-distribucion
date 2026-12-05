@@ -1,0 +1,10 @@
+JonJon AI Simple — canal de actualizaciones GitHub
+
+Actualización de prueba: confirma el flujo de descarga, verificación y reinicio.
+Las tareas empiezan desmarcadas, Solo inspección desactivado y recuperación automática activada.
+Selecciona únicamente las tareas deseadas y confirma el dispositivo y la cuenta.
+La clave OpenRouter se conserva cifrada en Windows; los perfiles guardados no se reemplazan.
+Si hay una tarea en curso, la actualización espera a que termine.
+El repositorio público distribuye archivos mediante HTTPS y SHA-256; no hay firma independiente.
+No publiques claves, perfiles, capturas ni registros.
+Los resultados del agente deben verificarse visualmente; sus instrucciones no garantizan límites de ejecución.
